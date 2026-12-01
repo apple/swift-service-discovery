@@ -13,6 +13,10 @@ jobs:
     uses: swiftlang/github-workflows/.github/workflows/soundness.yml@0.0.16
     with:
       license_header_check_project_name: "SwiftServiceDiscovery"
+      # Swift 6.4 fails the API breakage check with "invalid absolute path 'Swift.AnyHashable'".
+      # See https://github.com/swiftlang/swift-package-manager/issues/10868
+      # Remove this pin after the Swift 6.4 issue is fixed.
+      api_breakage_check_container_image: "swift:6.3-noble"
 
   unit-tests:
     name: Unit tests
