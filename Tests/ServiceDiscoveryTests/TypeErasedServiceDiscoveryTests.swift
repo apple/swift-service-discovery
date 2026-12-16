@@ -17,7 +17,7 @@ import Dispatch
 @testable import ServiceDiscovery
 import XCTest
 
-class TypeErasedServiceDiscoveryTests: XCTestCase {
+@available(macOS 12, iOS 15, tvOS 15, watchOS 8, *) class TypeErasedServiceDiscoveryTests: XCTestCase {
     typealias Service = String
     typealias Instance = HostPort
 
