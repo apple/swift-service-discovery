@@ -27,7 +27,6 @@ jobs:
         Release-Build: swift build -c release
       macos_runner_pool: general
       macos_swift_versions: '["current-2", "current-1", "current"]'
-      macos_xcode_versions: '["latest-beta"]'
       xcode_scheme: swift-service-discovery
       xcode_targets: '["macOS", "Catalyst", "iOS", "watchOS", "tvOS", "visionOS"]'
       enable_windows: false
