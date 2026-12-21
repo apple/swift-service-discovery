@@ -38,7 +38,7 @@ final class MockServiceDiscovery: ServiceDiscovery {
     }
 }
 
-final class AsyncAwaitTests: XCTestCase {
+@available(macOS 12, iOS 15, tvOS 15, watchOS 8, *) final class AsyncAwaitTests: XCTestCase {
     func testCancellationTokenIsInvoked() async throws {
         let discoveryService = MockServiceDiscovery()
 
